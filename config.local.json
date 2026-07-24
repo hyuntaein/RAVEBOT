@@ -1,0 +1,13 @@
+{
+  "accounts": [
+    {
+      "email": "hyuntaein@naver.com",
+      "app_password": "WDSLWRRKT2ZK"
+    }
+  ],
+  "imap_host": "imap.naver.com",
+  "imap_port": 993,
+  "download_dir": "C:\\Users\\eldorado\\Desktop\\개점일정\\다운로드",
+  "email": "hyuntaein@naver.com",
+  "app_password": "WDSLWRRKT2ZK"
+}
